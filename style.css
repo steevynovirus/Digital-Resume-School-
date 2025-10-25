@@ -4,18 +4,16 @@ body {
   color: #333;
   line-height: 1.6;
   margin: 0;
-  padding: 0 20px;
-}
-
-body > * {
-  max-width: 800px;
-  margin: 20px auto;
+  padding: 20px;
+  background: white;
 }
 
 h1 {
   color: #0a3d62;
-  font-size: 2.5em;
+  font-size: 1.25em;
   margin-bottom: 0;
+  flex-grow:2;
+  text-align: center;;
 }
 
 h2 {
@@ -33,16 +31,36 @@ h3 {
 .resume-image{
   width:150px;
   height:150px;
-  /* border-radius:50%; */
+  border-radius:50%;
   border: 3px solid #0a3d62;
 }
 
-section {
-  background: #ffffff;
-  padding: 15px 20px;
-  border-radius: 6px;
-  box-shadow: 0 0 6px rgba(0,0,0,0.05);
-  margin-bottom: 20px;
+.container{
+  border: solid 2px black;
 }
 
+section {
+  padding: 15px 30px;
+  border-radius: 6px;
+}
+
+.heading{
+  display: flex;
+  align-items: center;
+}
+
+.heading-content{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.heading-content p{
+  margin-top:0;
+  margin-bottom: 1rem;
+}
+
+hr{
+  max-width:95%;
+}
 
