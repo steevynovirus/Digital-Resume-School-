@@ -1,15 +1,14 @@
 body {
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  background: #f9f9f9;
-  color: #333;
+  background: #121212;
+  color: #30B132;
   line-height: 1.6;
   margin: 0;
   padding: 20px;
-  background: white;
 }
 
 h1 {
-  color: #0a3d62;
+  color: #30B132;;
   font-size: 1.25em;
   margin-bottom: 0;
   flex-grow:2;
@@ -17,14 +16,13 @@ h1 {
 }
 
 h2 {
-  color: #b33771;  /* border-bottom: 2px solid #b33771;
- */
+
   padding-bottom: 4px;
   margin-top: 30px;
 }
 
 h3 {
-  color: #3c6382;
+  color: #30B132;
   margin-top: 15px;
 }
 
@@ -32,11 +30,11 @@ h3 {
   width:150px;
   height:150px;
   border-radius:50%;
-  border: 3px solid #0a3d62;
+  border: 3px solid #30B132;
 }
 
 .container{
-  border: solid 2px black;
+  border: solid 2px #30B132;
 }
 
 section {
@@ -64,3 +62,62 @@ hr{
   max-width:95%;
 }
 
+.flex-container{
+  display:flex; 
+}
+
+.flex-container div{
+  padding: 1rem 4rem 1rem 1rem; 
+}
+
+.flex-form {
+margin:auto;
+max-width: 500px;
+  width: 100%;
+}
+.form-group{
+  display:flex;
+  justify-content:space-between;
+  margin-bottom: 0.50rem;
+}
+
+.form-group *{
+  margin:0 0.5rem 
+}
+
+.flex-form input {
+  background-color: transparent;
+  border: 1px solid #30B132;
+  width: 53%;
+  font-family: monospace;
+}
+
+.flex-form input[type="checkbox"]{
+width:unset;
+}
+
+.flex-form label {
+  font-family: monospace;
+}
+
+textarea{
+  width: 53%;
+
+  height:100px;
+}
+
+.form-btn-group{
+  display:flex;
+  justify-content: flex-end;
+}
+
+.form-btn-group button{
+  margin:0.5rem;
+}
+
+hr{
+  color: #30B132;
+  background-color: #30B132;
+  height: 2px;
+  border: none;
+}
